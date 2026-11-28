@@ -172,6 +172,113 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
 .exp-source-note{margin-top:10px;font-size:.74rem;color:#64748b;line-height:1.5}
 @media(max-width:600px){.storage-tools{align-items:flex-start}.storage-actions{width:100%}.utility-btn{flex:1}.exp-learning-state{margin:10px 12px 0}}
 
+
+/* AJUSTE EDITORIAL: texto justificado e associacoes sem caixas */
+.q-text,
+.match-intro,
+.match-item,
+.match-instruction,
+.exp-body,
+.exp-section,
+.exp-section p,
+.exp-section li,
+.lesson-quiz-question,
+.lesson-quiz-option,
+.feedback,
+.explanation-panel .exp-body p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+}
+.q-text{line-height:1.72}
+.match-intro{margin:0 0 12px}
+.matching-layout{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+  margin:12px 0 16px;
+  align-items:start;
+}
+.matching-column{
+  min-width:0;
+  border:0;
+  border-radius:0;
+  overflow:visible;
+  background:transparent;
+}
+.matching-column h4{
+  display:block;
+  padding:0 0 8px;
+  margin:0 0 8px;
+  background:transparent;
+  border:0;
+  border-bottom:1px solid #cbd5e1;
+  border-radius:0;
+  color:#1e40af;
+  font-size:.82rem;
+  letter-spacing:.035em;
+}
+.matching-column h4 small{
+  display:block;
+  margin-top:3px;
+  text-align:left;
+  color:#64748b;
+  font-size:.7rem;
+  font-weight:500;
+}
+.matching-items{
+  padding:0;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.match-item{
+  display:grid;
+  grid-template-columns:22px minmax(0,1fr);
+  gap:7px;
+  align-items:start;
+  min-height:0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  font-size:.88rem;
+  line-height:1.65;
+}
+.match-index,
+.match-blank{
+  display:inline;
+  min-width:0;
+  height:auto;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  color:#1e40af;
+  font-size:inherit;
+  font-weight:700;
+  text-align:left;
+}
+.match-blank{color:#475569}
+.match-instruction{
+  margin:10px 0 18px;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  color:inherit;
+  font-size:.88rem;
+  font-weight:600;
+}
+.option-btn{text-align:justify}
+.option-btn>span:not(.opt-letter){text-align:justify}
+.exp-body p,.exp-section p,.exp-section li{text-align:justify;line-height:1.7}
+@media(max-width:640px){
+  .matching-layout{grid-template-columns:1fr;gap:16px}
+  .matching-column h4{padding-bottom:6px;margin-bottom:7px}
+  .match-item{font-size:.87rem;line-height:1.68}
+}
+
 </style>
 </head>
 <body>
