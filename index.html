@@ -612,7 +612,7 @@ function formatQuestionText(text){
     .map(m=>m[1].trim()).filter(Boolean);
   if(firstItems.length<2||secondItems.length<2) return escHtml(text).replace(/\n/g,'<br>');
   const left=firstItems.map(x=>`<div class="match-item"><span class="match-index">${x.n}</span><span>${escHtml(x.text)}</span></div>`).join('');
-  const right=secondItems.map((x,i)=>`<div class="match-item match-description"><span class="match-blank">${String(i+1).padStart(2,'0')}</span><span>${escHtml(x)}</span></div>`).join('');
+  const right=secondItems.map(x=>`<div class="match-item match-description"><span class="match-blank">( )</span><span>${escHtml(x)}</span></div>`).join('');
   return `${prefix?`<div class="match-intro">${escHtml(prefix)}</div>`:''}<div class="matching-layout"><section class="matching-column"><h4>COLUNA I <small>Itens para relacionar</small></h4><div class="matching-items">${left}</div></section><section class="matching-column"><h4>COLUNA II <small>Descrições correspondentes</small></h4><div class="matching-items">${right}</div></section></div>${suffix?`<div class="match-instruction">${escHtml(suffix)}</div>`:''}`;
 }
 
