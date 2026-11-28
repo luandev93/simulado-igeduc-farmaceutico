@@ -485,11 +485,11 @@ function toggleExplanation(){
 
 function formatQuestionText(text){
   // Apresenta questões de associação em duas colunas visuais sem modificar o texto-fonte.
-  const start=text.match(/\\bColuna\\s+[I1]\\b/i);
+  const start=text.match(/\\bColuna\\s+[I1]\\s+(?=\\d+\\.)/i);
   if(!start) return escHtml(text).replace(/\\n/g,'<br>');
   const startIndex=start.index;
   const afterFirst=startIndex+start[0].length;
-  const second=text.slice(afterFirst).match(/\\bColuna\\s+(?:II|2)\\b/i);
+  const second=text.slice(afterFirst).match(/\\bColuna\\s+(?:II|2)\\s*(?=\\(__\\))/i);
   if(!second) return escHtml(text).replace(/\\n/g,'<br>');
   const secondIndex=afterFirst+second.index;
   const prefix=text.slice(0,startIndex).trim();
